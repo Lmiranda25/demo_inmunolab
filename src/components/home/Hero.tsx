@@ -30,7 +30,7 @@ export default function Hero() {
 
           <motion.h1
             variants={item}
-            className="mt-5 font-display text-4xl font-extrabold leading-[1.1] text-ink text-balance sm:text-5xl lg:text-6xl"
+            className="mt-5 font-display text-[1.85rem] font-extrabold leading-[1.12] text-ink text-balance xs:text-4xl sm:text-5xl lg:text-6xl"
           >
             Tu salud, con <span className="gradient-text">resultados</span> confiables y en línea.
           </motion.h1>
@@ -40,11 +40,11 @@ export default function Hero() {
             resultados desde casa. <strong className="text-ink/80">Nuestra experiencia a tu servicio.</strong>
           </motion.p>
 
-          <motion.div variants={item} className="mt-8 flex flex-wrap gap-3">
-            <Link to="/resultados" className="btn-primary">
+          <motion.div variants={item} className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <Link to="/resultados" className="btn-primary w-full sm:w-auto">
               <FileText size={18} /> Ver mis resultados
             </Link>
-            <Link to="/cotizador" className="btn-outline">
+            <Link to="/cotizador" className="btn-outline w-full sm:w-auto">
               Cotizar mi chequeo <ArrowRight size={18} />
             </Link>
           </motion.div>
@@ -85,7 +85,7 @@ export default function Hero() {
             <motion.div
               animate={{ y: [0, -10, 0] }}
               transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-              className="absolute -left-6 bottom-12 w-52 rounded-2xl bg-white/95 p-4 shadow-soft backdrop-blur"
+              className="absolute -left-2 bottom-8 w-44 rounded-2xl bg-white/95 p-3 shadow-soft backdrop-blur sm:-left-6 sm:bottom-12 sm:w-52 sm:p-4"
             >
               <div className="flex items-center gap-3">
                 <div className="grid h-10 w-10 place-items-center rounded-full bg-brand-green/15">

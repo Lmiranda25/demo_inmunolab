@@ -82,8 +82,8 @@ export default function ResultadoViewer({
                 <span className="h-5 w-1.5 rounded-full bg-brand-gradient" />
                 {ex.nombre}
               </h3>
-              <div className="overflow-hidden rounded-2xl border border-ink/5">
-                <table className="w-full text-sm">
+              <div className="overflow-x-auto rounded-2xl border border-ink/5">
+                <table className="w-full min-w-[420px] text-sm">
                   <thead className="bg-mist text-left text-xs uppercase tracking-wide text-ink/50">
                     <tr>
                       <th className="px-4 py-3 font-semibold">Parámetro</th>
